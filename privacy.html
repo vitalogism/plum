@@ -48,11 +48,11 @@ footer { padding: 16px 0 32px; color: var(--ink-soft); font-size: 15px; }
 </header>
 <main>
 <h1 id="plum-privacy-policy">Plum privacy policy</h1>
-<p>Effective 8 December 2026.</p>
+<p>Effective 11 December 2026.</p>
 <p>Plum is a Mandarin learning app for iPhone and iPad, made by Moshe Yang ("we"). This page says what data Plum handles, where it is kept and when anything leaves your device.</p>
 <h2 id="in-short">In short</h2>
 <ul><li>
-You can study without an account. Sign in with Apple to use Cloud Voice.
+You can study without an account. To use Cloud Voice, sign in with Apple, Google, a code sent by email, or a passkey.
 </li><li>
 Plum keeps your progress, scans and tone results on your device. Cloud Voice processes text you ask it to speak and stores a copy of your voice recording after you give permission.
 </li><li>
@@ -79,13 +79,22 @@ Plum has no ads, advertising trackers or marketing analytics. We do not sell you
 <ul><li>
 <strong>On iPhone.</strong> Apple system voices and compatible voice models that are already installed work on your device. When supported models are available to download, the download goes through Plum's content delivery service. Your local voice recording stays on the device unless you choose to upload it.
 </li><li>
-<strong>Cloud Voice account.</strong> When you sign in with Apple, Plum creates an account with an internal user ID and a protected identifier derived from Apple's sign-in. Plum does not request your name or email address. It uses session information and may store an encrypted Apple token for revoking the connection when you delete the account.
+<strong>Cloud Voice account.</strong> Plum creates an account with an internal user ID and a protected identifier derived from how you signed in. Each sign-in method makes a separate account. Plum does not request your name. It uses session information.
+<ul><li>
+<strong>Apple.</strong> The identifier is derived from Apple's sign-in. Plum does not request your email address. It may store an encrypted Apple token for revoking the connection when you delete the account.
+</li><li>
+<strong>Google.</strong> You sign in on Google's page. Plum asks Google only for a sign-in ID, not your name or email address, and keeps only the identifier derived from it. <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies to signing in with Google.
+</li><li>
+<strong>Email code.</strong> Plum sends a 6-digit code to the address you enter, through its email provider, Resend, which processes the address to deliver the email. Plum keeps the identifier derived from the address, not the address itself, and keeps the code, protected the same way, for up to 10 minutes.
+</li><li>
+<strong>Passkey.</strong> Your device creates the passkey and keeps its private key. Plum stores the passkey's public key, a protected form of its ID, and when it was created and last used. Deleting the account deletes them, and Plum keeps the protected ID for 45 days so that the passkey can't sign in again.
+</li></ul>
 </li><li>
 <strong>My voice in the cloud.</strong> If you confirm that the recording is your own, Plum uploads the recording and its voice details, such as the name, transcript, language and pitch information. These are stored encrypted for your account on Cloudflare. You can delete the voice in Settings → Voice.
 </li><li>
 <strong>Generating speech.</strong> Plum sends the text you want spoken to its Cloudflare API. The API sends it to the speech service hosted by Modal, along with your voice recording if you select a cloud copy of your voice. The speech service processes that material to generate audio. It does not write the request text or recording to disk or logs. It may keep a temporary voice representation in memory for up to 10 minutes. Plum does not use this content to train its models.
 </li><li>
-<strong>Operating the service.</strong> Plum keeps account usage counts to enforce Cloud Voice limits. Its server logs record service activity such as request type, status, timing, character counts and a shortened account hash. They do not contain your recording, spoken text or sign-in credentials.
+<strong>Operating the service.</strong> Plum keeps account usage counts to enforce Cloud Voice limits. Its server logs record service activity such as request type, status, timing, character counts and a shortened account hash. They do not contain your recording, spoken text, email address or sign-in credentials. To limit sign-in attempts, Plum counts requests per minute under a protected form of your IP address and deletes the counts within an hour.
 </li></ul>
 <h2 id="what-your-device-fetches-from-the-internet">What your device fetches from the internet</h2>
 <ul><li>
