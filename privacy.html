@@ -94,7 +94,7 @@ Plum has no ads or advertising trackers. We do not sell your personal data.
 </li></ul>
 <h2 id="voices">Voices</h2>
 <ul><li>
-<strong>On your device.</strong> Apple's system voices and voice models that are already installed work on your device. Some voice models are downloaded first.
+<strong>On your device.</strong> Plum plays saved audio on your device. Playing a saved clip does not send its text to Cloud voice.
 </li><li>
 <strong>Your account.</strong> Plum creates an account with an internal user ID and a protected identifier derived from how you signed in. Each sign-in method makes a separate account. Plum does not request your name. It keeps session information until 90 days after the session ends, or up to 365 days while the account has a progress backup, to know how long the account has been unused. The account is kept until you delete it.
 <ul><li>
@@ -111,7 +111,7 @@ Plum has no ads or advertising trackers. We do not sell your personal data.
 </li><li>
 <strong>Voices from test versions.</strong> Some test versions before the first public release could make a voice from a recording. A recording uploaded with one is stored encrypted for that account on Cloudflare, and is used only to speak in that voice for that account. We don't use it to identify anyone or to train our models, and don't sell it. It is deleted when you delete your account, or 90 days after your sign-in ends. You can also email us to ask about it.
 </li><li>
-<strong>Making speech.</strong> Plum sends the text to be spoken to its Cloudflare API, which passes it to the speech service hosted by Modal. That includes a text in Read when you listen to it. The speech service does not write the text to disk or logs.
+<strong>Making speech.</strong> When you use Cloud voice, Plum sends the text to be spoken to its Cloudflare API, which passes it to the speech service hosted by Modal. That includes a text in Read when you listen to it. The speech service does not write the text to disk or logs.
 </li><li>
 <strong>Operating the service.</strong> Plum counts the characters spoken for each account to enforce Cloud voice's limits, and keeps the counts for 31 days. Its server logs record service activity such as request type, status, timing, character counts and a shortened account hash. They do not contain the spoken text, email address or sign-in credentials. The service sees your IP address and limits sign-in attempts using counters keyed by a protected form of the address. If you have Plum Pro, the app sends the App Store's signed record of the purchase with Cloud voice requests, so the account gets Pro's larger limit. Plum keeps the product, when it ends and a protected identifier derived from the purchase with the account, until a month after it ends or you delete the account. After a refund it keeps that protected identifier, so the refunded purchase can't count again.
 </li></ul>
